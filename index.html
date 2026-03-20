@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- 
+        Icono de la pestaña: se muestra en la barra del navegador.
+        Se utiliza un icono genérico de "portafolio" para representar el sitio.
+    -->
+    <link rel="icon" href="imagenes/trabajo.ico" type="image/x-icon">
+
+    <meta charset="UTF-8">
+
+    <!-- 
+        Viewport: Esencial para que la web se vea bien en móviles.
+        Asegura que el ancho de la página se ajuste al ancho del dispositivo.
+    -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- 
+        Título de la página: aparece en la pestaña del navegador y en los resultados de búsqueda.
+        El título es profesional y descriptivo para mejorar presentación y SEO.
+    -->
+    <title>Marco Pozal</title>
+
+    <!-- 
+        Conexión con la hoja de estilos: Enlaza este HTML con el archivo CSS.
+        Toda la parte de diseño (colores, fuentes, etc.) estará en estilos.css.
+    -->
+    <link rel="stylesheet" href="estilos.css">
+
+    <!-- 
+        Se incluye una librería de iconos (Font Awesome) para poder usar iconos
+        de forma sencilla y mejorar la presentación visual.
+    -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <!-- Cabecera principal del sitio web, con posición fija para una navegación constante. -->
+    <header class="cabecera-fija">
+        <!-- Contenedor para alinear los elementos de la cabecera (logo y menú). -->
+        <div class="contenido-cabecera">
+            <!-- Enlace principal que funciona como logo y lleva al inicio de la página. -->
+            <a href="#inicio" class="nombre-cabecera">MARCO POZAL MATIAS</a>
+            
+            <!-- Menú de navegación principal para el desplazamiento entre secciones. -->
+            <nav>
+                <a href="#perfil">Perfil</a>
+                <a href="#habilidades">Habilidades</a>
+                <a href="#proyectos">Proyectos</a>
+                <a href="#intereses">Intereses</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+        </div>
+    </header>
+    
+    <!-- Sección de Inicio: Es la primera vista que el usuario tiene del sitio. Presenta el titular principal. -->
+    <section id="inicio" class="seccion-inicio">
+        <div class="contenido-seccion">
+            <h1>Técnico Informático y Desarrollador Junior</h1>
+            <p>Apasionado por la tecnología y la resolución de problemas. Buscando nuevos retos profesionales.</p>
+        </div>
+    </section>
+
+    <!-- Sección de Perfil Profesional: Ofrece un resumen de la experiencia y enfoque del profesional. -->
+    <section id="perfil" class="animar-aparecer">
+        <div class="contenido-seccion">
+            <h2>Perfil Profesional</h2>
+            <p>
+                Soy un técnico versátil con una sólida base tanto en hardware como en software. Mi experiencia práctica se demuestra en proyectos como el <strong>ensamblaje de ordenadores</strong>, donde aplico mis conocimientos de hardware para construir equipos eficientes y a medida.
+                <br><br>
+                En el ámbito del software, he desarrollado <strong>aplicaciones móviles para Android</strong> y <strong>juegos en Java</strong>, lo que demuestra mi capacidad para crear soluciones funcionales y entretenidas. Mi objetivo es combinar mi pasión por la tecnología y la resolución de problemas para seguir aprendiendo y aportando valor en el sector IT.
+            </p>
+        </div>
+    </section>
+
+    <!-- Sección de Habilidades: Muestra las competencias clave de forma interactiva. -->
+    <section id="habilidades" class="animar-aparecer">
+        <div class="contenido-seccion">
+            <h2>Mis Habilidades</h2>
+            <!-- Rejilla para organizar las tarjetas de habilidad. -->
+            <div class="grid-habilidades-nuevo">
+                <!-- Cada tarjeta es un punto de entrada para un modal con más detalles. -->
+                <!-- El atributo 'data-modal' conecta la tarjeta con su modal correspondiente. -->
+                <div class="tarjeta-habilidad" data-modal="modal-hardware">
+                    <div class="icono-habilidad"><i class="fas fa-desktop"></i></div>
+                    <h3>Hardware</h3>
+                    <p>Mantenimiento y reparación de equipos informáticos.</p>
+                </div>
+                
+                <div class="tarjeta-habilidad" data-modal="modal-software">
+                    <div class="icono-habilidad"><i class="fas fa-cogs"></i></div>
+                    <h3>Software</h3>
+                    <p>Instalación y configuración de sistemas y aplicaciones.</p>
+                </div>
+                
+                <div class="tarjeta-habilidad" data-modal="modal-redes">
+                    <div class="icono-habilidad"><i class="fas fa-network-wired"></i></div>
+                    <h3>Redes</h3>
+                    <p>Conocimientos básicos de redes y configuración.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Proyectos: Presenta una selección de trabajos realizados. -->
+    <section id="proyectos" class="animar-aparecer">
+        <div class="contenido-seccion">
+            <h2>Mis Proyectos</h2>
+            <div class="grid-proyectos">
+                <!-- Tarjeta de Proyecto 1: Montaje de PC y Juego Interactivo -->
+                <!-- Esta tarjeta abre un modal con un juego al ser pulsada. -->
+                <div class="tarjeta-proyecto tarjeta-juego-modal" data-modal="modal-juego-pc">
+                    <video src="imagenes/videoMontaje.mp4" autoplay muted loop playsinline></video>
+                    <h3>Montaje de PC</h3>
+                    <p>Vídeo demostrativo del proceso de montaje y ensamblaje de un ordenador desde cero. ¡Haz clic para jugar!</p>
+                </div>
+                
+                <!-- Tarjeta de Proyecto 2: Aplicación Android -->
+                <!-- Esta tarjeta funciona como un enlace a otra página. -->
+                <div class="tarjeta-proyecto juego-link" data-url="reminders.html" style="cursor: pointer;">
+                    <video src="imagenes/desarrolloApp.mp4" autoplay muted loop playsinline></video>
+                    <h3>Aplicación Android</h3>
+                    <p>Demostración de una aplicación móvil desarrollada para el instituto.</p>
+                </div>
+
+                <!-- Tarjeta de Proyecto 3: Juego en Java -->
+                <div class="tarjeta-proyecto juego-link" data-url="eliminar_cuadrados.html" style="cursor: pointer;">
+                    <video src="imagenes/juegoJava.mp4" autoplay muted loop playsinline></video>
+                    <h3>Juego en Java</h3>
+                    <p>Ejemplo de un juego que hice puramente en Java.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Intereses: Comparte aficiones y gustos personales para dar un toque más humano al perfil. -->
+    <section id="intereses" class="animar-aparecer">
+        <div class="contenido-seccion">
+            <h2>Mis Intereses</h2>
+            <div class="grid-intereses">
+                <!-- Tarjeta de Interés: Naturaleza -->
+                <div class="tarjeta-interes">
+                    <img src="imagenes/naturaleza.jpg" alt="Naturaleza">
+                    <h3>El Campo</h3>
+                    <p>Disfruto de la serenidad y los paisajes del campo.</p>
+                </div>
+                <!-- Tarjeta de Interés: Videojuegos -->
+                <div class="tarjeta-interes">
+                    <img src="imagenes/videojuegos.jpg" alt="Videojuegos">
+                    <h3>Videojuegos de Historia</h3>
+                    <p>Los Videojuegos de historia me permiten explorar mundos nuevos y diferentes y a aprender sobre muchas cosas.</p>
+                </div>
+                <!-- Tarjeta de Interés: Tecnología -->
+                <div class="tarjeta-interes">
+                    <img src="imagenes/tecnologia.jpg" alt="Tecnología">
+                    <h3>La Informática</h3>
+                    <p>Me gusta la parte tecnológica de la informática.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Contacto: Proporciona métodos directos para la comunicación. -->
+    <section id="contacto" class="animar-aparecer">
+        <div class="contenido-seccion">
+            <h2>Contacto</h2>
+            <p>Si mi perfil te ha resultado interesante, no dudes en contactarme.</p>
+            <!-- Contenedor para los enlaces de contacto (Email, LinkedIn, GitHub). -->
+            <div class="enlaces-contacto">
+                <a href="mailto:mpm0064@alu.medac.es" class="boton-contacto"><i class="fas fa-envelope"></i> Enviar Email</a>
+                <a href="https://www.linkedin.com/in/marco-pozal-71769a302/" class="boton-contacto" target="_blank"><i class="fab fa-linkedin"></i> Perfil de LinkedIn</a>
+                <a href="https://github.com/marcopozalmatias/Web-presentacion-Marco-Pozal-Matias" class="boton-contacto" target="_blank"><i class="fab fa-github"></i> Perfil de GitHub</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pie de página: Contiene información de copyright y cierre del sitio. -->
+    <footer>
+        <p>&copy; 2026 Marco Pozal - Todos los derechos reservados.</p>
+    </footer>
+    
+    <!-- Modales: ventanas emergentes que muestran información detallada. Ocultas por defecto. -->
+
+    <!-- Modal para la habilidad de Hardware. -->
+    <div id="modal-hardware" class="modal"> 
+        <div class="contenido-modal">
+            <span class="cerrar-modal">&times;</span>
+            <h2>Hardware</h2>
+            <img src="imagenes/portatil.jpg" alt="Hardware">
+            <p>Tengo experiencia en el mantenimiento y reparación de una amplia gama de equipos, incluyendo PCs de sobremesa, portátiles, TPVs, impresoras y otros periféricos. Me siento cómodo diagnosticando y solucionando problemas de hardware de manera eficiente.</p>
+        </div>
+    </div>
+
+    <!-- Modal para la habilidad de Software. -->
+    <div id="modal-software" class="modal">
+        <div class="contenido-modal">
+            <span class="cerrar-modal">&times;</span>
+            <h2>Software</h2>
+            <img src="imagenes/sap.jpg" alt="Software">
+            <p>Poseo conocimientos en la instalación y configuración de sistemas operativos Windows, así como en el uso de software de gestión como SAP y Service Now para el seguimiento de incidencias. También tengo conocimientos en HTML, CSS y JavaScript.</p>
+        </div>
+    </div>
+
+    <!-- Modal para la habilidad de Redes. -->
+    <div id="modal-redes" class="modal">
+        <div class="contenido-modal">
+            <span class="cerrar-modal">&times;</span>
+            <h2>Redes</h2>
+            <img src="imagenes/torre.jpg" alt="Redes">
+            <p>Cuento con conocimientos básicos de redes, incluyendo la configuración de routers, switches y puntos de acceso. Soy capaz de solucionar problemas de conectividad y asegurar el correcto funcionamiento de una red local.</p>
+        </div>
+    </div>
+
+    <!-- Modal para el Juego de Componentes de PC. -->
+    <div id="modal-juego-pc" class="modal">
+        <div class="contenido-modal">
+            <!-- Botón para cerrar el modal. -->
+            <span class="cerrar-modal">&times;</span>
+            <h2>Juego: Identifica el Componente</h2>
+            <!-- Contenedor principal del juego. -->
+            <div id="juego-pc-contenido">
+                <p>¡Bienvenido! Lee la descripción y adivina de qué componente de PC se trata.</p>
+                <!-- Contenedor para mostrar la descripción del componente. -->
+                <div id="descripcion-componente-container">
+                    <p id="descripcion-componente"></p>
+                </div>
+                <!-- Contenedor donde se generan dinámicamente las opciones de respuesta. -->
+                <div id="opciones-respuesta-container">
+                    <!-- Los botones de respuesta se generarán aquí vía JavaScript. -->
+                </div>
+                <!-- Párrafo para mostrar el resultado de la respuesta (Correcto/Incorrecto). -->
+                <p id="resultado-juego"></p>
+                <!-- Botón para avanzar a la siguiente pregunta, oculto por defecto. -->
+                <button id="boton-siguiente-pregunta" style="display:none;">Siguiente</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Enlace al archivo JavaScript principal que gestiona toda la interactividad. -->
+    <script src="script.js"></script>
+
+</body>
+</html>

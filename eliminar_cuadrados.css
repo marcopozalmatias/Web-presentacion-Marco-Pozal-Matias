@@ -1,0 +1,57 @@
+/* Estilo general para toda la página del juego. */
+body {
+    /* Fondo negro para una estética retro/gamer. */
+    background-color: #000;
+    /* Color de texto verde brillante, tipo "hacker". */
+    color: #0f0;
+    /* Fuente de estilo pixelado/retro. 'cursive' es una alternativa genérica. */
+    font-family: 'Press Start 2P', cursive;
+    /* Centra todo el texto de la página. */
+    text-align: center;
+}
+
+/* Estilo para el título principal "Eliminar Cuadrados". */
+h1 {
+    /* Tamaño de fuente grande. */
+    font-size: 3rem;
+    /* Sombra de texto verde brillante para darle un efecto de neón. */
+    text-shadow: 0 0 10px #0f0;
+}
+
+/* Estilo para el lienzo (canvas) del juego. */
+canvas {
+    /* Un fondo gris muy oscuro, ligeramente diferente del fondo del body. */
+    background-color: #111;
+    /* Un borde verde brillante alrededor del área de juego. */
+    border: 2px solid #0f0;
+    /* Una sombra exterior para que el lienzo parezca brillar. */
+    box-shadow: 0 0 15px #0f0;
+}
+
+/* Estilo para el botón de "Volver". */
+.back-button {
+    /* Lo convierte en un bloque en línea para poder darle padding y margen. */
+    display: inline-block;
+    /* Espacio por encima del botón. */
+    margin-top: 20px;
+    /* Espacio interior para hacerlo más grande y fácil de clickear. */
+    padding: 10px 20px;
+    /* Color del texto verde brillante. */
+    color: #0f0;
+    /* Quita el subrayado por defecto de los enlaces. */
+    text-decoration: none;
+    /* Borde verde brillante, a juego con el resto del estilo. */
+    border: 2px solid #0f0;
+    /* Usa la misma fuente retro que el resto de la página. */
+    font-family: 'Press Start 2P', cursive;
+    /* Transición suave para los cambios de color al pasar el ratón. */
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Estilo para el botón de "Volver" cuando el ratón está encima. */
+.back-button:hover {
+    /* El fondo se vuelve verde. */
+    background-color: #0f0;
+    /* El texto se vuelve negro para contrastar con el fondo verde. */
+    color: #000;
+}

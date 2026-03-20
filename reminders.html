@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<!-- El tipo de documento, fundamental para que el navegador sepa qué versión de HTML usar. -->
+<html lang="es"> <!-- La etiqueta raíz del documento, 'lang="es"' indica que la página está en español. -->
+<head>
+    <!-- Define el conjunto de caracteres que se usará, UTF-8 es el estándar universal. -->
+    <meta charset="UTF-8">
+    <!-- Esencial para el diseño responsive, hace que el ancho de la web se ajuste al del dispositivo. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- El título que aparece en la pestaña del navegador. -->
+    <title>Aplicación de Recordatorios</title>
+    <!-- Añade un icono a la pestaña del navegador. -->
+    <link rel="icon" href="imagenes/juegoandroid.ico" type="image/x-icon">
+    <!-- Enlaza este archivo HTML con su hoja de estilos CSS para darle diseño. -->
+    <link rel="stylesheet" href="reminders.css">
+</head>
+<body>
+    <!-- El contenedor principal que envuelve toda la aplicación. -->
+    <div class="container">
+        <!-- El título principal de la aplicación. -->
+        <h1>Recordatorios</h1>
+        <!-- El área donde el usuario introduce nuevas tareas. -->
+        <div class="input-area">
+            <!-- El campo de texto para escribir el recordatorio. 'placeholder' es el texto que se muestra antes de escribir. -->
+            <input type="text" id="task-input" placeholder="Añadir nuevo recordatorio...">
+            <!-- El botón que el usuario pulsará para añadir el recordatorio. -->
+            <button id="add-task-btn">Añadir</button>
+        </div>
+        <!-- Una lista desordenada (ul) que contendrá todos los recordatorios. JavaScript la llenará dinámicamente. -->
+        <ul id="task-list">
+            <!-- Las tareas (elementos de lista <li>) se añadirán aquí mediante JavaScript. -->
+        </ul>
+        <!-- Un enlace para volver a la página principal del portafolio, a la sección de proyectos. -->
+        <a href="index.html#proyectos" class="back-button">Volver</a>
+    </div>
+    <!-- Enlaza este HTML con el archivo JavaScript que le dará funcionalidad. -->
+    <script src="reminders.js"></script>
+</body>
+</html>

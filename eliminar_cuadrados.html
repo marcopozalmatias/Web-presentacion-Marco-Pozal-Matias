@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<!-- El tipo de documento, fundamental para que el navegador sepa qué versión de HTML usar. -->
+<html lang="es"> <!-- La etiqueta raíz del documento, 'lang="es"' indica que la página está en español. -->
+<head>
+    <!-- Define el conjunto de caracteres que se usará, UTF-8 es el estándar universal. -->
+    <meta charset="UTF-8">
+    <!-- Esencial para el diseño responsive, hace que el ancho de la web se ajuste al del dispositivo. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- El título que aparece en la pestaña del navegador. -->
+    <title>Eliminar Cuadrados</title>
+    <!-- Añade un icono a la pestaña del navegador. -->
+    <link rel="icon" href="imagenes/iconojuego.ico" type="image/x-icon">
+    <!-- Enlaza este archivo HTML con su hoja de estilos CSS para darle diseño. -->
+    <link rel="stylesheet" href="eliminar_cuadrados.css">
+</head>
+<body>
+    <!-- El título principal del juego. -->
+    <h1>Eliminar Cuadrados</h1>
+    <!-- El elemento <canvas> es un lienzo donde se dibujará el juego usando JavaScript. -->
+    <canvas id="gameCanvas" width="800" height="600"></canvas>
+    <!-- Instrucción para el jugador. -->
+    <p>Pulsa ESPACIO o haz CLICK para disparar</p>
+    <!-- Un enlace para volver a la página principal del portafolio, a la sección de proyectos. -->
+    <a href="index.html#proyectos" class="back-button">Volver</a>
+    <!-- Enlaza este HTML con el archivo JavaScript que contiene toda la lógica del juego. -->
+    <script src="eliminar_cuadrados.js"></script>
+</body>
+</html>
